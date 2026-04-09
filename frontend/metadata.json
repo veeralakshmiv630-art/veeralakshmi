@@ -1,0 +1,5 @@
+{
+  "name": "MediReport AI",
+  "description": "AI-powered medical report generation and analysis platform for diagnostic images and lab results.",
+  "requestFramePermissions": ["microphone"]
+}
